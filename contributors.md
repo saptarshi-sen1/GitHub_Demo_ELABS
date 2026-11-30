@@ -7,6 +7,11 @@ Add your details below!
 | Saptarshi Sen | Lead | Cloud COmputing |
 |  |  |  |
 |  |  |  |
+| Name | GitHub Username | Area of Interest |
+|---|---|---|
+| Ritika Chaira | ritikachaira ctrl | Cloud Computing |
+|  |  |  |
+|  |  |  |
 
 ## Instructions
 
