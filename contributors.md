@@ -7,10 +7,11 @@ Add your details below!
 | Saptarshi Sen | Lead | Cloud COmputing |
 |  |  |  |
 |  |  |  |
+| Hemant Raj|Hemant25277|UI/UX Designing|
 
 ## Instructions
 
-1. Add your name.
+1. Add your name. 
 2. Add your GitHub username.
 3. Mention your area of interest.
 4. Do not modify another participant's entry.
