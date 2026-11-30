@@ -8,7 +8,11 @@ Add your details below!
 |  |  |  |
 |  |  |  |
 | Hemant Raj|Hemant25277|UI/UX Designing|
-
+| Anjali Jaiswal | Member | Cloud Computing          :)
+|---|---|---|
+| Ritika Chaira | ritikachaira ctrl | Cloud Computing |
+|  |  |  |
+|  |  |  |
 ## Instructions
 
 1. Add your name. 
