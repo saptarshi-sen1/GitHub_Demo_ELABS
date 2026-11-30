@@ -7,7 +7,7 @@ Add your details below!
 | Saptarshi Sen | Lead | Cloud COmputing |
 |  |  |  |
 |  |  |  |
-
+| Anjali Jaiswal | Member | Cloud Computing          :)
 ## Instructions
 
 1. Add your name.
