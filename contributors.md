@@ -8,6 +8,10 @@ Add your details below!
 |  |  |  |
 |  |  |  |
 | Anjali Jaiswal | Member | Cloud Computing          :)
+|---|---|---|
+| Ritika Chaira | ritikachaira ctrl | Cloud Computing |
+|  |  |  |
+|  |  |  |
 ## Instructions
 
 1. Add your name.
