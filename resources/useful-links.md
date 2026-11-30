@@ -12,6 +12,7 @@ Here are some useful resources to get started with Git, GitHub and Cloud Computi
 ## Cloud Computing
 
 - [AWS Documentation](https://docs.aws.amazon.com/)
+- [GCP Docs](https://google.com)
 - [Microsoft Azure Documentation](https://learn.microsoft.com/en-us/azure/)
 - [Google Cloud Documentation](https://cloud.google.com/docs)
 
